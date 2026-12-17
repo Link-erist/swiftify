@@ -159,7 +159,9 @@ u can also get every build from [shredos.dev](https://shredos.dev/#download)
 
 ## before you start
 
-- **spotify premium.** playback goes through librespot, and that only works with premium.
+- **spotify premium.** both ways swiftify plays music need it: librespot only works with
+  premium, and spotify only gives out [soloist](#spotify-soloist) api keys to premium accounts.
+  free accounts can't play anything in swiftify.
 - **a spotify client id.** your library, playlists and search come from the spotify
   web api through your own developer app. the first launch walks u through it.
   make an app in the [spotify developer dashboard](https://developer.spotify.com/dashboard),
@@ -176,6 +178,9 @@ u can also get every build from [shredos.dev](https://shredos.dev/#download)
 spotify refuses librespot the keys to decrypt songs mostly on newer accounts (librespot's
 logs say `error audio key 0 1`), so every song fails. swiftify can play
 spotify's songs through [spotify soloist](https://developer.spotify.com/documentation/soloist) instead, spotify's own connect client, which isnt affected.
+
+> [!NOTE]
+> soloist needs **spotify premium** too. without it the soloist dashboard says "Spotify Premium Required" and wont let u generate an api key.
 
 <details>
 <summary><b>set up soloist</b></summary>
